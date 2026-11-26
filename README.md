@@ -1,18 +1,18 @@
 ### Hi there, I'm Elif Ceyda 👋
 
-- 🎓 Computer Programming Student & Aspiring Network / Cybersecurity & Automation Specialist
-- 🛡️ Practicing Network Security, VLANs, ACLs, DMZ architectures, and VoIP systems
-- 💻 Developing desktop & backend tools with C#, Python, and Go
-- 🤖 Exploring AI-driven automation solutions
+- 🎓 Computer Programming student & intern focusing on networking, system administration, and software development
+- 🛡️ Learning network fundamentals and basic security concepts through hands-on labs (VLANs, ACLs, DMZ, FTP/HTTP)
+- 💻 Building desktop applications and backend tools with C#, Python, and Go
+- 🤖 Exploring AI-assisted automation workflows
 
-### 🛠️ Technologies & Tools
+### 🛠️ Technologies & Tools I Use
 
-- **Networking & Security:** Cisco Packet Tracer, VLANs, ACL, DMZ, FreePBX (VoIP), Linux
-- **Programming & Backend:** C# (Windows Forms), Python, Go (Golang), SQL, PostgreSQL
-- **DevOps & Tools:** Docker, Git, GitHub, Streamlit
+- **Networking & Systems:** Cisco Packet Tracer, Linux basics, FreePBX (VoIP)
+- **Programming & Databases:** C# (Windows Forms), Python, Go, SQL, PostgreSQL
+- **Tools:** Docker, Git, GitHub, Streamlit
 
-### 🎯 Focus & Goals
+### 🎯 Current Focus
 
-- Build practical network security and infrastructure labs
-- Develop desktop applications and AI-powered automation tools
-- Expand hands-on experience in system administration and cybersecurity
+- Improving practical networking and system administration skills
+- Building functional desktop apps and automation scripts
+- Sharing hands-on lab work and learning projects on GitHub
